@@ -183,7 +183,7 @@ filter:
   # AI 模式标签排序开关（仅 ai 模式生效）
   # true: 按标签优先级排序（来自兴趣描述提取顺序）
   # false: 按匹配条数排序（条数多的在前）
-  priority_sort_enabled: true
+  priority_sort_enabled: false
 
 
 # ===============================================================
